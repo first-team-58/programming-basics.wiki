@@ -1,5 +1,3 @@
-# FRC Programming Training Module
-
 ## Table of Contents
 1. [What is Driver Station](#what-is-driver-station)
 2. Driver Station Basics and Log Files

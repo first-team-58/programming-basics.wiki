@@ -1,11 +1,11 @@
 ## Table of Contents
 1. [What is Driver Station](#what-is-driver-station)
-2. Driver Station Basics and Log Files
-3. Enabling/Disabling Protocol
-4. Radio Programming
-5. Where is Code Stored for Each Robot
-6. How is Code Deployed
-7. AdvantageKit Advanced Logging
+2. [Driver Station Basics and Log Files](#driver-station-basics-and-log-files)
+3. [Enabling/Disabling Protocol](#enablingdisabling-protocol)
+4. [Radio Programming](#radio-programming)
+5. [Where is Code Stored for Each Robot](#where-is-code-stored-for-each-robot)
+6. [How is Code Deployed](#how-is-code-deployed)
+7. [AdvantageKit Advanced Logging](#advantagekit-advanced-logging)
 
 ---
 
@@ -889,3 +889,4 @@ public class GyroIOSim implements GyroIO {
 ---
 
 **Training Complete!** You now have the essential knowledge to work with Team 58's FRC robot programming workflow.
+
